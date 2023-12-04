@@ -9,7 +9,7 @@ Ik heb zelf een User Story gekozen om deze sprint aan te gaan werken. Deze komt 
 
 * Bij de pagina 'Uitleningen en reserveringen' een knop toe te voegen waarmee je je item makkelijk en snel kunt verlengen. 
 
-En dat je ook kunt zien wat/dat je hebt verlengd. Dan maak ik gebruik van feedback en feedforward.
+Als gebruiker wil ik functionaliteit zodat je makkelijk en snel items kunt verlengen. Ook dat je kunt zien wat/dat je hebt verlengd. Via deze manier maak ik gebruik van feedback en feedforward.
 
 
 
