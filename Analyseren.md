@@ -1,7 +1,7 @@
 # Analyseren
 
 ## User Story
-Ik heb zelf een User Story gekozen om deze sprint aan te gaan werken. Deze komt uit de feedback die ik heb gekregen tijdens de sprint-review van sprint 4. Voor deze User story kan ik gebruik maken van interactieven elementen.
+Ik heb zelf een User Story gekozen om deze sprint aan te gaan werken. Deze heb ik gehaald uit de feedback die ik heb gekregen tijdens de sprint-review van sprint 4. Voor deze User story kan ik gebruik maken van interactieven elementen.
 
 * Bij de pagina 'Uitleningen en reserveringen' een knop toe te voegen waarmee je je item makkelijk en snel kunt verlengen. 
 
