@@ -14,5 +14,5 @@ De dagen waar in staat over hoe lang je item verloopt, veranderen automatisch me
 
 
 ## Breakdown schets
-Ik heb ook een Breakdown schets geschetst gemaakt om zo alvast voor mezelf wat overzicht te krijgen als ik ga beginnen met bouwen. 
+Ik heb ook een Breakdown schets geschetst gemaakt om zo alvast voor mezelf wat overzicht te krijgen voor als ik ga beginnen met bouwen. 
 
