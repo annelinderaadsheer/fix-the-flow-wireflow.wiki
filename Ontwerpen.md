@@ -8,6 +8,7 @@ Ik heb een Wireflow schets geschetst die alle mogelijke output, de belangrijkste
 Op mijn schets kun je zien wat er gebeurd als je op de knop verlengen drukt.
 De test in de knop veranderd in 'Verlengd' en er komt een pop-up met tekst waar staat dat je verlengd hebt.
 De dagen waar in staat over hoe lang je item verloopt, veranderen automatisch mee als je verlengd.
+Ik heb geprobeerd met een andere kleur de interactie duidelijk aan te geven en elke state een nummer en titel gegeven om het overzichtelijk te maken.
 
 ## Breakdown schets
 Ik heb ook een Breakdown schets geschetst gemaakt om zo alvast voor mezelf wat overzicht te krijgen voor als ik ga beginnen met bouwen. 
