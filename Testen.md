@@ -11,7 +11,6 @@ Je bent al ingelogd op je OBA account, en zit op de pagina 'Uitleningen en verle
 * Je wilt het gevonden boek verlengen
 
 ## Proef-test de scenario's
-* Je bent een student die er last-minute achter komt dat je nog een boek hebt die je de volgende dag moet inleveren en wilt dit snel verlengen
 * Je bent een drukke moeder die weinig tijd heeft en snel een boek wilt kunnen verlengen voor haar kind
 
 ## Test met gebruikers
