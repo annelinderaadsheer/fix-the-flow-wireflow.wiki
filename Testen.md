@@ -7,12 +7,12 @@ Je bent al ingelogd op je OBA account, en zit op de pagina 'Uitleningen en verle
 
 ## Scenario's
 * Je ziet het overzicht van je uitgeleende boeken
-* Zoek het boek dat je wilt verlengen
+* Je zoekt het boek dat je wilt verlengen
 * Je wilt het gevonden boek verlengen
 
 ## Proef-test de scenario's
-* Je bent op zoek naar een boek die je wilt verlengen
-* Je bent een drukke moeder die weinig tijd heeft en snel een boek wilt kunnen verlengen
+* Je bent een student die er last-minute achter komt dat je nog een boek hebt die je de volgende dag moet inleveren en wilt dit snel verlengen
+* Je bent een drukke moeder die weinig tijd heeft en snel een boek wilt kunnen verlengen voor haar kind
 
 ## Test met gebruikers
 * Kan de gebruiker de knop 'Verlengen' makkelijk vinden
