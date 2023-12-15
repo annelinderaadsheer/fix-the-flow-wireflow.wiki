@@ -17,8 +17,11 @@ Je bent al ingelogd op je OBA account, en zit op de pagina 'Uitleningen en verle
 * Kan de gebruiker de knop 'Verlengen' makkelijk vinden
 * Weet de gebruiker dat je met de knop 'Verlengen' het boek kunt verlengen
 
+### Getest met 2e jaars:
+* Tip: Zorg ervoor dat de aantal dagen over hoe lang het boek verloopt mee veranderd als je het boek verlengd hebt.
+* Top: De verleng knop is duidelijk te vinden en het is goed dat de kleur en tekst in de knop mee veranderd als je erop hebt gedrukt.
 
-
-
+## Eigen conclusie
+Tijdens het testen ben ik er zelf achtergekomen dat de knop naar 'Meer informatie' misschien overbodig is en de informatie van het boek ook zelf op de pagina te vinden kan zijn. Hierdoor is het uiteindelijk ook makkelijker om de knop 'Verlengen' te vinden en wordt de pagina in het geheel wat overzichtelijker.
 
 
