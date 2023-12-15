@@ -24,4 +24,7 @@ Je bent al ingelogd op je OBA account, en zit op de pagina 'Uitleningen en verle
 ## Eigen conclusie
 Tijdens het testen ben ik er zelf achtergekomen dat de knop naar 'Meer informatie' misschien overbodig is en de informatie van het boek ook zelf op de pagina te vinden kan zijn. Hierdoor is het uiteindelijk ook makkelijker om de knop 'Verlengen' te vinden en wordt de pagina in het geheel wat overzichtelijker.
 
+<img width="847" alt="Scherm­afbeelding 2023-12-15 om 11 24 09" src="https://github.com/annelinderaadsheer/fix-the-flow-wireflow/assets/144004885/cfaa7ecd-f0ac-464b-b38b-f4b74fa00c7d">
+
+
 
