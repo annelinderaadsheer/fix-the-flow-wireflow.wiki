@@ -15,4 +15,15 @@ Ik heb ook een Breakdown schets geschetst gemaakt om zo alvast voor mezelf wat o
 
 <img width="1046" alt="Scherm­afbeelding 2023-12-06 om 12 40 10" src="https://github.com/annelinderaadsheer/fix-the-flow-wireflow/assets/144004885/3187188f-67f0-4180-be79-df7516a0adc1">
 
+## Zero State schetsen
 
+Voor de Zero State heeft een 1e jaars uit een andere squad die mijn website nog niet heeft gezien, mijn website getest via de drie onderstaande vragen. Dit kun je terug vinden bij het **'Testen'**.
+* Wat is er? (Wat kan ik hier doen?)
+* Waar ben je? (Straatnaambordjes)
+* Waar kan je naartoe? (Wegbewijzering)
+
+Vervolgens heb ik dit met een 2e jaars uitgewerkt in schetsen. 
+
+<img width="1129" alt="Scherm­afbeelding 2023-12-20 om 11 38 07" src="https://github.com/annelinderaadsheer/fix-the-flow-wireflow/assets/144004885/3fc5f401-9fb5-49c6-a772-2b415609f619">
+
+<img width="1024" alt="Scherm­afbeelding 2023-12-20 om 11 38 39" src="https://github.com/annelinderaadsheer/fix-the-flow-wireflow/assets/144004885/ee3908b5-154b-40d2-875b-75e249456b52">
