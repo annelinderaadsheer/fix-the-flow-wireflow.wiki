@@ -31,7 +31,7 @@ Voor de Zero State heeft een 1e jaars uit een andere squad die mijn website nog 
 ### Wat is er? (Wat kan ik hier doen?)
 Je bent op zoek naar het boek dat je wilt verlengen of de pagina waarop je kunt verlengen.
 
-Tip: 
+Tip: Verander de zoek optie naar 'Naar welk boek bent u opzoek?'
 ### Waar ben je? (Straatnaambordjes)
 Je bent op de home pagina.
 ### Waar kan je naartoe? (Wegbewijzering)
