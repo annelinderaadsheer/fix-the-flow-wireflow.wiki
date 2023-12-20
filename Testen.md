@@ -36,3 +36,4 @@ Tip: Verander de zoek optie naar 'Naar welk boek bent u opzoek?'
 Je bent op de home pagina.
 ### Waar kan je naartoe? (Wegbewijzering)
 Via de navigatiebar kun je naar verschillende pagina's of als je op de zoek button klikt kun je direct naar een boek dat je zoekt.
+
