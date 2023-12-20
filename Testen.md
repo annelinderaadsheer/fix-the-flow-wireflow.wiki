@@ -24,5 +24,11 @@ Je bent al ingelogd op je OBA account, en zit op de pagina 'Uitleningen en verle
 ## Eigen conclusie
 Tijdens het testen ben ik er zelf achtergekomen dat de knop naar 'Meer informatie' misschien overbodig is en de informatie van het boek ook zelf op de pagina te vinden kan zijn. Hierdoor is het uiteindelijk ook makkelijker om de knop 'Verlengen' te vinden en wordt de pagina in het geheel wat overzichtelijker.
 
+## Zero State
 
-
+### Wat is er?
+Je bent op zoek naar het boek dat je wilt verlengen of de pagina waarop je kunt verlengen.
+### Waar ben je?
+Je bent op de home pagina.
+### Waar kan je naartoe?
+Via de navigatiebar kun je naar verschillende pagina's of als je op de zoek button klikt kun je direct naar een boek dat je zoekt.
