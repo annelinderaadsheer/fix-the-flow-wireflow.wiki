@@ -28,9 +28,9 @@ Tijdens het testen ben ik er zelf achtergekomen dat de knop naar 'Meer informati
 
 Voor de Zero State heeft een 1e jaars uit een andere squad die mijn website nog niet heeft gezien, mijn website getest via de drie onderstaande vragen.
 
-### Wat is er?
+### Wat is er? (Wat kan ik hier doen?)
 Je bent op zoek naar het boek dat je wilt verlengen of de pagina waarop je kunt verlengen.
-### Waar ben je?
+### Waar ben je? (Straatnaambordjes)
 Je bent op de home pagina.
-### Waar kan je naartoe?
+### Waar kan je naartoe? (Wegbewijzering)
 Via de navigatiebar kun je naar verschillende pagina's of als je op de zoek button klikt kun je direct naar een boek dat je zoekt.
